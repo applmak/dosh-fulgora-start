@@ -1,0 +1,12 @@
+{
+  "name": "dosh-fulgora-start",
+  "version": "0.1.0",
+  "title": "Fulgora Start (No Advanced Logistics)",
+  "author": "applmak@gmail.com",
+  "factorio_version": "2.0",
+  "dependencies": [
+    "base >= 2.0",
+    "space-age"
+  ],
+  "description": "This mod starts the player on Fulgora with a minimal number of adjustments to make it possible to win as well as no requester chests, significantly changing the design of factories on Fulgora."
+}
